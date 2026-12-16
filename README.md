@@ -6,7 +6,7 @@
 ![Planet Mouse](<img width="994" height="553" alt="image" src="https://github.com/user-attachments/assets/1d96bb55-bd7a-49f7-8457-8330cd0011ff" />
 )
 
-[Link to Source Code]((https://github.com/MrShrewHelper/Planet-Mouse-Dev-Team/tree/main/src/PlanetMouse))
+[Link to Source Code](https://github.com/MrShrewHelper/Planet-Mouse-Dev-Team/tree/main/src/PlanetMouse)
 
 
 ### Calculator 2026
