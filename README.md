@@ -3,9 +3,10 @@
 ## Term 1 Projects
 ### Group Project
 
-![Planet Mouse](https://github.com/amani-liu1/ProgrammingPortfolio/blob/main/images/calc2026.png?raw=true)
+![Planet Mouse](<img width="994" height="553" alt="image" src="https://github.com/user-attachments/assets/1d96bb55-bd7a-49f7-8457-8330cd0011ff" />
+)
 
-[Link to Source Code](https://github.com/amani-liu1/ProgrammingPortfolio/tree/main/src/Calculator)
+[Link to Source Code]([https://github.com/amani-liu1/ProgrammingPortfolio/tree/main/src/Calculator](https://github.com/MrShrewHelper/Planet-Mouse-Dev-Team/tree/main/src/PlanetMouse))
 
 
 ### Calculator 2026
