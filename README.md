@@ -3,7 +3,8 @@
 ## Term 1 Projects
 ### Group Project
 
-![Planet Mouse](<img width="994" height="553" alt="image" src="https://github.com/user-attachments/assets/1d96bb55-bd7a-49f7-8457-8330cd0011ff" />)
+![Planet Mouse]([Screenshot 2026-12-16 at 7.44.48 AM.zip](https://github.com/user-attachments/files/36449889/Screenshot.2026-12-16.at.7.44.48.AM.zip)
+)
 
 [Link to Source Code](https://github.com/MrShrewHelper/Planet-Mouse-Dev-Team/tree/main/src/PlanetMouse)
 
