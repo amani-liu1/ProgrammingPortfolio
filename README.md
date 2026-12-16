@@ -1,8 +1,14 @@
 # Amani's Programming Portfolio
 
 ## Term 1 Projects
+### Group Project
 
-### Calculator 2025
+![Planet Mouse](https://github.com/amani-liu1/ProgrammingPortfolio/blob/main/images/calc2026.png?raw=true)
+
+[Link to Source Code](https://github.com/amani-liu1/ProgrammingPortfolio/tree/main/src/Calculator)
+
+
+### Calculator 2026
 
 ![Calculator2026](https://github.com/amani-liu1/ProgrammingPortfolio/blob/main/images/calc2026.png?raw=true)
 
